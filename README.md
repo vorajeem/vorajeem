@@ -3,7 +3,7 @@
 - I’m interested in 
 
 --->
-- I'm pretty new to software development using Git.
+- I'm learning software development using Git.
 - 🌱 I’m currently learning Bndtools/ Javascript(Vue.js)/Java/C firmware coding
 - 📫 How to reach me: Drop me a message.
 
