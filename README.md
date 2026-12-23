@@ -4,7 +4,7 @@
 
 --->
 - I'm learning software development using Git.
-- 🌱 I’m currently learning Bndtools/ Javascript(Vue.js)/Java/C firmware coding
+- 🌱 I’m currently learning Delphi/Bndtools/ Javascript(Vue.js)/Java/C firmware coding
 - 📫 How to reach me: Drop me a message.
 
 <!---
